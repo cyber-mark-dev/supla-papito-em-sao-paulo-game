@@ -1,4 +1,4 @@
-# Supla — Papito em São Paulo
+# Supla - Papito em São Paulo
 
 Uma aventura 2D com ação, música e a energia das ruas de São Paulo.
 
