@@ -1,0 +1,73 @@
+# Supla — Papito em São Paulo
+
+Uma aventura 2D com ação, música e a energia das ruas de São Paulo.
+
+Acompanhe Papito e sua banda em uma jornada pela cidade rumo ao palco. Explore os cenários, converse com personagens, ajude a equipe e enfrente os obstáculos que aparecem pelo caminho. Entre equipamentos, ensaios e muita correria, cada missão aproxima a banda do próximo show.
+
+## O jogo
+
+- **Ação com visão de cima:** movimente-se, mire com o mouse e combine ataques, esquivas e um pulso especial.
+- **Exploração e missões:** interaja com personagens, transporte equipamentos e resolva desafios pelo cenário.
+- **Música na aventura:** participe de momentos de ritmo e acompanhe a trilha e os efeitos integrados ao jogo.
+- **Visual retrô:** cenários e personagens em 2D, com uma identidade inspirada na cultura urbana e no rock.
+- **Progresso local:** continue sua jornada e acompanhe pontuações, conquistas e desempenho.
+- **Opções de jogo:** ajuste a dificuldade, os volumes de música e efeitos e a redução de movimento.
+
+## Como jogar
+
+### Requisitos
+
+- Windows com **Windows PowerShell 5.1** (`powershell.exe`) e .NET Framework.
+- Teclado e mouse.
+
+### Iniciar
+
+1. Use **Code → Download ZIP** para baixar o repositório.
+2. Extraia o ZIP para uma pasta.
+3. Abra a pasta extraída e dê dois cliques em **`INICIAR.cmd`**.
+4. No menu do jogo, pressione **Enter** para começar.
+
+Mantenha os arquivos e as pastas do projeto juntos. O jogo deve ser iniciado a partir da pasta extraída, e não de dentro do ZIP.
+
+Se preferir iniciar pelo terminal, abra o Windows PowerShell na pasta do jogo e execute:
+
+```powershell
+powershell.exe -NoLogo -NoProfile -STA -File .\Supla_Papito_SP.ps1
+```
+
+O iniciador usa o Windows PowerShell clássico; o PowerShell 7 não é compatível com esta versão.
+
+## Controles
+
+| Ação | Comando |
+| --- | --- |
+| Mover | **W, A, S, D** ou **setas** |
+| Mirar | **Mouse** |
+| Atacar | **Botão esquerdo do mouse** |
+| Interagir | **F** ou **E** |
+| Esquivar | **Espaço** |
+| Pulso especial | **R** |
+| Soltar equipamento carregado | **G** |
+| Diário de missões | **J** ou **Q** |
+| Bestiário | **B** |
+| Pausar | **P** ou **Esc** durante a partida |
+| Confirmar e avançar | **Enter** |
+| Tela cheia | **F11** ou **Alt + Enter** |
+| Ligar ou desligar efeitos sonoros | **M** |
+
+Nos desafios de ritmo, use **F**, **E** ou **Espaço**, seguindo as indicações na tela. Algumas interações exigem manter a tecla pressionada.
+
+## Progresso
+
+O progresso e as preferências ficam salvos localmente. O jogo procura o salvamento ao iniciar e registra o avanço durante a aventura.
+
+## Arquivos do projeto
+
+```text
+INICIAR.cmd          Iniciador para Windows
+Supla_Papito_SP.ps1   Jogo com código integrado
+src/                 Código-fonte em C#
+tests/               Testes automatizados
+```
+
+Projeto independente de fã, inspirado no rock e na cidade de São Paulo.
