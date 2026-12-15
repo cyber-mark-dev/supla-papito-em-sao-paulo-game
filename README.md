@@ -13,6 +13,29 @@ Acompanhe Papito e sua banda em uma jornada pela cidade rumo ao palco. Explore o
 - **Progresso local:** continue sua jornada e acompanhe pontuações, conquistas e desempenho.
 - **Opções de jogo:** ajuste a dificuldade, os volumes de música e efeitos e a redução de movimento.
 
+## Galeria de mapas
+
+Capturas dos cenários geradas pelo renderizador do jogo.
+
+<table>
+  <tr>
+    <td width="50%"><strong>MASP</strong><br><img src="docs/images/mapas/masp.png" alt="Cenário do MASP" width="640"></td>
+    <td width="50%"><strong>Galeria do Rock</strong><br><img src="docs/images/mapas/galeria-do-rock.png" alt="Cenário da Galeria do Rock" width="640"></td>
+  </tr>
+  <tr>
+    <td><strong>Estação República</strong><br><img src="docs/images/mapas/estacao-republica.png" alt="Cenário da Estação República" width="640"></td>
+    <td><strong>Santa Ifigênia</strong><br><img src="docs/images/mapas/santa-ifigenia.png" alt="Cenário de Santa Ifigênia" width="640"></td>
+  </tr>
+  <tr>
+    <td><strong>Hangar 110 / Bom Retiro</strong><br><img src="docs/images/mapas/hangar-110.png" alt="Cenário do Hangar 110" width="640"></td>
+    <td><strong>Ensaio no Bixiga</strong><br><img src="docs/images/mapas/ensaio-no-bixiga.png" alt="Cenário do ensaio no Bixiga" width="640"></td>
+  </tr>
+  <tr>
+    <td><strong>Vale do Anhangabaú</strong><br><img src="docs/images/mapas/vale-do-anhangabau.png" alt="Cenário do Vale do Anhangabaú" width="640"></td>
+    <td><strong>Concreto e Distorção</strong><br><img src="docs/images/mapas/concreto-e-distorcao.png" alt="Cenário de Concreto e Distorção" width="640"></td>
+  </tr>
+</table>
+
 ## Como jogar
 
 ### Requisitos
