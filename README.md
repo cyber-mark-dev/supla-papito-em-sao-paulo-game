@@ -13,6 +13,28 @@ Acompanhe Papito e sua banda em uma jornada pela cidade rumo ao palco. Explore o
 - **Progresso local:** continue sua jornada e acompanhe pontuações, conquistas e desempenho.
 - **Opções de jogo:** ajuste a dificuldade, os volumes de música e efeitos e a redução de movimento.
 
+## Gameplay
+
+Sequências de demonstração encenadas no motor do jogo, em loop e sem áudio.
+
+### Explore São Paulo
+
+Um passeio pelo MASP, pela Galeria do Rock e pelo Bixiga.
+
+![Tour pelos cenários de São Paulo](docs/images/gameplay/opcao-1-tour.gif)
+
+### Ação, esquiva e pulso
+
+Combate musical nas ruas de Santa Ifigênia.
+
+![Combate com ataques, esquiva e pulso](docs/images/gameplay/opcao-2-acao.gif)
+
+### Missões e ritmo
+
+Entrega de equipamento e um trecho do desafio de ritmo.
+
+![Entrega de equipamento e desafio de ritmo](docs/images/gameplay/opcao-3-missao-e-ritmo.gif)
+
 ## Galeria de mapas
 
 Capturas dos cenários geradas pelo renderizador do jogo.
